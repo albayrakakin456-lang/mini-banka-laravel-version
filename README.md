@@ -2,6 +2,10 @@
 
 Laravel 12 ile geliştirilmiş mini bankacılık uygulaması.
 
+## Canlı Demo
+
+**[Uygulamayı canlı olarak aç](http://feneriumbanka.u02.dehasofteticaret.com/)**
+
 Bu proje Laravel öğrenmek ve gerçek bir proje üzerinde Route, Controller, Model, Migration, Blade, Validation, Auth, Middleware, Eloquent ve veritabanı işlemlerini uygulamak amacıyla geliştirilmiştir.
 
 ## Özellikler
